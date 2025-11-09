@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Ticketing UI</title>
+    <link rel="stylesheet" href="ticketing.css">
+</head>
+<body>
+    <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>SupportDesk</h2>
+      <ul>
+        <li class="active">All Tickets</li>
+        <li>Open</li>
+        <li>Pending</li>
+        <li>Resolved</li>
+        <li>Settings</li>
+      </ul>
+    </aside>
+
+    <!-- Ticket List -->
+    <section class="ticket-list">
+      <div class="header">
+        <h3>Tickets</h3>
+        <button class="new-ticket">+ New Ticket</button>
+      </div>
+
+      <div class="ticket">
+        <h4>Login issue on mobile app</h4>
+        <p>Customer: <strong>Jane Doe</strong></p>
+        <span class="status open">Open</span>
+      </div>
+
+      <div class="ticket">
+        <h4>Unable to reset password</h4>
+        <p>Customer: <strong>John Smith</strong></p>
+        <span class="status pending">Pending</span>
+      </div>
+
+      <div class="ticket">
+        <h4>Billing discrepancy on last invoice</h4>
+        <p>Customer: <strong>Mary Johnson</strong></p>
+        <span class="status resolved">Resolved</span>
+      </div>
+    </section>
+
+    <!-- Ticket Details / Chat -->
+    <section class="chat-area">
+      <div class="chat-header">
+        <h3>Login issue on mobile app</h3>
+        <span class="status open">Open</span>
+      </div>
+
+      <div class="chat-messages">
+        <div class="message from-customer">
+          <p>Hi, I can’t log in to the app since yesterday.</p>
+          <span>09:14 AM</span>
+        </div>
+        <div class="message from-agent">
+          <p>Hello Jane, sorry to hear that. Have you tried resetting your password?</p>
+          <span>09:18 AM</span>
+        </div>
+      </div>
+
+      <div class="chat-input">
+        <input type="text" placeholder="Type your message...">
+        <button>Send</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
+    
+                
+                   
